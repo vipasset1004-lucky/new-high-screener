@@ -1,10 +1,10 @@
 {
-  "scan_date": "2026-12-09T04:24:43.506852",
+  "scan_date": "2026-12-09T07:59:06.275015",
   "total_found": 2,
   "total_scanned": 760,
   "breadth_scan": 0.3,
   "naver_breadth": null,
-  "breadth_trend": "▲",
+  "breadth_trend": "─",
   "results": [
     {
       "ticker": "012750",
@@ -284,7 +284,8 @@
     }
   ],
   "prev_tickers": [
-    "012750"
+    "012750",
+    "272450"
   ],
-  "prev_scan_date": "2026-12-08T10:08:02.533517"
+  "prev_scan_date": "2026-12-09T04:24:43.506852"
 }
