@@ -1,10 +1,10 @@
 {
-  "scan_date": "2026-12-17T23:04:05.501474",
+  "scan_date": "2026-12-18T02:34:02.776620",
   "total_found": 6,
   "total_scanned": 772,
   "breadth_scan": 0.8,
   "naver_breadth": null,
-  "breadth_trend": "▲",
+  "breadth_trend": "─",
   "results": [
     {
       "ticker": "236200",
@@ -839,10 +839,12 @@
     }
   ],
   "prev_tickers": [
-    "092730",
-    "003490",
     "236200",
-    "029460"
+    "092730",
+    "011200",
+    "044820",
+    "029460",
+    "141000"
   ],
-  "prev_scan_date": "2026-12-17T05:43:11.128787"
+  "prev_scan_date": "2026-12-17T23:04:05.501474"
 }
